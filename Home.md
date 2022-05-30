@@ -1,17 +1,17 @@
 #Group 13
 |sino|Questions|Answer|Objective|Function|Constraint|
 |----|---------|------|---------|--------|----------|
-|1|What kind of toy do you need?|A toy with launching mechanism||Yes|
-|2|What should be the dimensions?|It should be like rectangular box type|||Yes
-|3|What should be the weight?|Light weight|Yes|||
-|4|Should be it portable or fixed?|Portable||Yes|
-|5|What is the budget?|Between 1000-1500Rs|||Yes
-|6|Size of the model?|12*6 Inches|||Yes
-|7|What is the distance to be covered?|15-20 Metres|||Yes
-|8|Do you need lights during the launching?|Yes||Yes|
-|9|Do you need outer covering?|Yeah,sure|Yes|||
-|10|Do you need automatic or monitering?|Monitered device||Yes|
-|11|Do you prefer any specific color?|Multi-Coloured|||Yes
-|12|What kind of material would you like to have?|Metallic based|Yes|||
+|1|WHAT KIND OF TOY DO YOU NEED?|A TOY WITH LAUNCHING MECHANISM||YES|
+|2|WHAT SHOULD BE THE DIMENSIONS?|IT SHOULD BE LIKE RECTANGULAR BOX TYPE|||YES
+|3|WHAT SHOULD BE THE WEIGHT?|LIGHT WEIGHT|YES|||
+|4|SHOULD BE IT PORTABLE OR FIXED?|PORTABLE||YES|
+|5|WHAT IS THE BUDGET?|BETWEEN 1000-1500RS|||YES
+|6|SIZE OF THE MODEL?|12*6 INCHES|||YES
+|7|WHAT IS THE DISTANCE TO BE COVERED?|15-20 METRES|||YES
+|8|DO YOU NEED LIGHTS DURING THE LAUNCHING?|YES||YES|
+|9|DO YOU NEED OUTER COVERING?|YEAH,SURE|YES|||
+|10|DO YOU NEED AUTOMATIC OR MONITERING?|MONITERED DEVICE||YES|
+|11|DO YOU PREFER ANY SPECIFIC COLOR?|MULTI-COLOURED|||YES
+|12|WHAT KIND OF MATERIAL WOULD YOU LIKE TO HAVE?|METALLIC BASED|YES|||
 
 
