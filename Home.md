@@ -83,7 +83,13 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 #2.2 Function Tree
 
-<img src="https://github.com/B-division-2021-22/Group13-repo/files/8823022/explortion.docx">
+<img src="https://user-images.githubusercontent.com/105427982/171614308-b1deaf73-2d51-46a9-8e62-61623acc52c3.png">
+
+#2.3 Function Clustering
+
+
+
+
 
 
 
