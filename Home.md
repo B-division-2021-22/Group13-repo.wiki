@@ -1,17 +1,75 @@
-#Group 13
-|sino|Questions|Answer|Objective|Function|Constraint|
+#1. Problem Definition
+# Need Statement:
+PN toy company wants to develop new type of toys with launching or throwing mechanisms. Durable and safe to handle.
+
+#1.1 Question and answer 
+|Sl.no|Questions|Answer|Objective|Function|Constraint|
 |----|---------|------|---------|--------|----------|
 |1|WHAT KIND OF TOY DO YOU NEED?|A TOY WITH LAUNCHING MECHANISM||YES|
-|2|WHAT SHOULD BE THE DIMENSIONS?|IT SHOULD BE LIKE RECTANGULAR BOX TYPE|||YES
+|2|WHAT SHOULD BE THE DIMENSIONS?|IT SHOULD BE RECTANGULAR BOX TYPE|||YES
 |3|WHAT SHOULD BE THE WEIGHT?|LIGHT WEIGHT|YES|||
 |4|SHOULD BE IT PORTABLE OR FIXED?|PORTABLE||YES|
 |5|WHAT IS THE BUDGET?|BETWEEN 1000-1500RS|||YES
-|6|SIZE OF THE MODEL?|12*6 INCHES|||YES
-|7|WHAT IS THE DISTANCE TO BE COVERED?|15-20 METRES|||YES
-|8|DO YOU NEED LIGHTS DURING THE LAUNCHING?|YES||YES|
+|6|SIZE OF THE MODEL?|30.6 INCHES|||YES
+|7|WHAT IS THE DISTANCE TO BE COVERED?|0.5-1 METRES|||YES
+|8|DO YOU NEED LIGHTS DURING THE LAUNCHING?|NO||YES|
 |9|DO YOU NEED OUTER COVERING?|YEAH,SURE|YES|||
-|10|DO YOU NEED AUTOMATIC OR MONITERING?|MONITERED DEVICE||YES|
+|10|DO YOU NEED SEMI-AUTOMATIC OR MONITERING?|SEMI-AUTOMATIC||YES|
 |11|DO YOU PREFER ANY SPECIFIC COLOR?|MULTI-COLOURED|||YES
 |12|WHAT KIND OF MATERIAL WOULD YOU LIKE TO HAVE?|METALLIC BASED|YES|||
+
+#1.2 Basic Survey and Requirements
+
+|Sl.no|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
+|1|WEIGHT OF DEVICE|IT SHOULD BE EASY TO CARRY AND TRANSPORTABLE|
+|2|NO OF OPERATIONS|THE DEVICE SHOULD WORK FOR AT LEAST FOR 5-6 ATTEMPTS|
+|3|COST|DEVICE SHOULD BE BUILT WITH MINIMUM BUDGET|
+|4|NO OF BALLS TO BE LAUNCHED|THE DEVICE SHOULD LAUNCH TWO BALLS PER MINUTE|
+|5|MATERIALS TO BE USED|DEVICE SHOULD BE MADE UP OF NON-TOXIC MATERIALS AND LIGHT WEIGHT|
+
+#1.3 IDENTIFYING CLIENT'S OBJECTIVES
+
+|Sl.no|Objectives|
+|-----|----------|
+|1|DEVICE SHOULD BE SEMI-AUTOMATIC|
+|2|DEVICE SHOULD BE PORTABLE|
+|3|DEVICE SHOULD BE USER-FRIENDLY|
+
+# Problem Definition Version 1.1:-
+
+Design a semi-automatic pin ball launching device able to do accurate launch, it should be portable and user-friendly.
+
+#1.4 Identify  Constraints
+
+|Sl.no|Constraints|
+|-----|-----------|
+|1|IT SHOULD BE RECTANGULAR BOX TYPE|
+|2|BETWEEN 1000-1500RS|
+|3|30.6 INCHES|
+|4|0.5-1 METRES|
+|5|MULTI-COLOURED|
+
+# Problem definition version 1.2
+
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 30.6 inches,should be able to launch atleast 2 balls per minute,budget to build should not exceed 1500 and it should work 1 hour.
+
+#1.5 Establish Functions
+
+|Sl.no|Functions| 
+|-----|---------|
+|1|A TOY WITH LAUNCHING MECHANISM|
+|2|PORTABLE|
+|3|WE DO NOT NEED LIGHT DURING LAUNCH|
+|4|SEMI-AUTOMATIC|
+
+# Problem Definition Version 1.3:-
+
+
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 30.6 inches,should be able to launch atleast 2 balls per minute,budget to build should not exceed 1500 and it should work 1 hour.The device will display level score.
+ 
+
+ 
+
 
 
