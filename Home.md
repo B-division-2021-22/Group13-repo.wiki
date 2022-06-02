@@ -67,7 +67,25 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 
 Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 30.6 inches,should be able to launch atleast 2 balls per minute,budget to build should not exceed 1500 and it should work 1 hour.The device will display level score.
- 
+
+
+#2 Conceptual Design and Product Architecture
+
+#2.1 Establishing Functions
+
+|Sl.no|Functions|
+|-----|---------|
+|1|HOLD THE DEVICE|
+|2|CHECK THE BALL AVAILABILITY|
+|3|RELEASING THE BALL FROM THE MOUTH OF THE DEVICE|
+|4|MOVE BALL TO THE WITHDRAWAL SECTION|
+|5|INDICATE PROCESS COMPLETION|
+
+#2.2 Function Tree
+
+<img src="https://github.com/B-division-2021-22/Group13-repo/files/8823022/explortion.docx">
+
+
 
  
 
