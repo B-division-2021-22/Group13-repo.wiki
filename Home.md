@@ -91,7 +91,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 #2.5 Establishing Means-Morphological Chart
 
-|Sl.no|Functios|Mean 1|Mean 2|Mean 3|
+|Sl.no|FunctioNs|Mean 1|Mean 2|Mean 3|
 |-----|--------|------|------|------|
 |1|HOLD THE TOY|SQUARE|CIRCLE|RECTANGLE|
 |2|INDICATE THE LAUNCH|PRODUCE SOUND|PRODUCE SMOKE|PRODUCE LIGHT|
