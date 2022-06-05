@@ -87,7 +87,16 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 #2.3 Function Clustering
 
+<img src="https://user-images.githubusercontent.com/105860004/172037010-429e56d5-7694-4c07-9dd0-bfee4b960c4e.jpeg">
+
+
 #2.4 Sub System Identified
+
+|SL.NO|UNITS|
+|-----|-----|
+|1|HANDLING UNIT|
+|2|SIGNALLING UNIT|
+|3|LAUNCHING UNIT|
 
 #2.5 Establishing Means-Morphological Chart
 
