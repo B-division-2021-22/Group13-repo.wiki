@@ -95,7 +95,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 |SL.NO|UNITS|
 |-----|-----|
 |1|HANDLING UNIT|
-|2|SIGNALLING UNIT|
+|2|SIGNALING UNIT|
 |3|LAUNCHING UNIT|
 
 #2.5 Establishing Means-Morphological Chart
