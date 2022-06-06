@@ -71,9 +71,6 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 30.6 inches,should be able to launch atleast 2 balls per minute,budget to build should not exceed 1500 and it should work 1 hour.The device will display level score.
 
-
-#2 Conceptual Design and Product Architecture
-
 #2.1 Establishing Functions
 
 |Sl.no|Functions|
@@ -110,6 +107,42 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 |3|LAUNCH THE TOY|REMOTE CONTROL|BY BATTERY|MANUALLY|
 |4|MODEL TYPE|PLASTIC|WOOD|STEEL|
 |5|STORAGE|CYLINDRICAL|RECTANGULAR|SPIRAL|
+
+#2.6 Concept Generation
+
+#2.6.1 Concept 1
+
+<img src="https://user-images.githubusercontent.com/105427982/172192036-206fdaa9-697a-43d0-9be8-e01415319f59.jpeg" width =300 height=400>
+
+#2.6.2 Concept 2
+
+<img src="https://user-images.githubusercontent.com/105427982/172187155-3e7f34ff-cd21-4cd7-a8f6-936778bb704e.jpeg" width=300 height=400>
+
+#2.6.3 Concept 3
+
+<img src="https://user-images.githubusercontent.com/105427982/172187364-9b0194b0-5b63-43db-8e44-22a94abf9d56.jpeg" width=300 height=400>
+
+#2.6.4 Concept 4
+
+<img src="https://user-images.githubusercontent.com/105427982/172192721-af5b6b74-2780-4b04-a8cd-79da7e13cb25.jpeg" width=300 height=400>
+
+# 3.2 Write Pugh chart for 4 alternative designs shown in the figures
+|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|----|----|----|----|----|----|
+|Safety|9|+|Datum|+|++|
+|Ease of Use|7|-|Datum|-|+|
+|Portability|6|+|Datum|-|+|
+|Use of standard parts|8|+|Datum|-|+|
+|cost|7|-|Datum|-|-|
+|score(+)||23||9|39|
+|score(-)||14|||7|
+|Total||9||-19|32|
+
+# Selected design:-
+
+<img src="https://user-images.githubusercontent.com/105427982/172192721-af5b6b74-2780-4b04-a8cd-79da7e13cb25.jpeg" width=300 height=400>
+
+
 
 
 
