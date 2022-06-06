@@ -78,7 +78,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 |Sl.no|Functions|
 |-----|---------|
-|1|HOLD THE DEVICE|
+|1|HOLD THE TOY|
 |2|CHECK THE BALL AVAILABILITY|
 |3|RELEASING THE BALL FROM THE MOUTH OF THE DEVICE|
 |4|MOVE BALL TO THE WITHDRAWAL SECTION|
@@ -103,7 +103,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 #2.5 Establishing Means-Morphological Chart
 
-|Sl.no|FunctioNs|Mean 1|Mean 2|Mean 3|
+|Sl.no|Functions|Mean 1|Mean 2|Mean 3|
 |-----|--------|------|------|------|
 |1|HOLD THE TOY|SQUARE|CIRCLE|RECTANGLE|
 |2|INDICATE THE LAUNCH|PRODUCE SOUND|PRODUCE SMOKE|PRODUCE LIGHT|
