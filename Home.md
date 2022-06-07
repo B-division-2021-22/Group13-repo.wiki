@@ -135,7 +135,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 |Use of standard parts|8|+|Datum|-|+|
 |cost|7|-|Datum|-|-|
 |score(+)||23||9|39|
-|score(-)||14|||7|
+|score(-)||14||28|7|
 |Total||9||-19|32|
 
 # Selected design:-
