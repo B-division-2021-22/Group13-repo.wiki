@@ -12,7 +12,7 @@ TABLE 1:Questions and answers
 |2|What should be the shape of the device?|It should be rectangular in shape|||Yes
 |3|What should be the weight?|Light weight|Yes|||
 |4|Should it be portable or fixed?|Portable||Yes|
-|5|What is the budget?|Between 3000-4000RS|||Yes
+|5|What is the budget?|Between Rs3000-Rs4000|||Yes
 |6|Size of the model?|0.5-1m|||Yes
 |7|Do you need lights during launching?|No||Yes|
 |8|Do you need outer covering?|Yes|Yes|||
@@ -59,7 +59,7 @@ TABLE 4:Identified constraints
 
  PROBLEM DEFINITION VERSION 1.2
 
-Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed 4000 RS and it should work 1 hour.
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed Rs4000  and it should work 1 hour.
 
 ## 1.5 ESTABLISH FUNCTIONS
 
@@ -111,7 +111,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|
 |-----|--------|------|------|------|
-|1|HOLD THE TOY|SQUARE|CIRCLE|RECTANGLE|
+|1|Hold the toy|Square|CIRCLE|RECTANGLE|
 |2|INDICATE THE LAUNCH|PRODUCE SOUND|PRODUCE SMOKE|PRODUCE LIGHT|
 |3|LAUNCH THE TOY|REMOTE CONTROL|BY BATTERY|MANUALLY|
 |4|MODEL TYPE|PLASTIC|WOOD|STEEL|
