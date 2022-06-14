@@ -1,104 +1,112 @@
-#**WELCOME TO GROUP-13**
-
-
-#1. Problem Definition
-# Need Statement:
+# 1. PROBLEM DEFINITION
+ NEED STATEMENT:
 PN toy company wants to develop new type of toys with launching or throwing mechanisms. Durable and safe to handle.
 
-#1.1 Question and answer 
+## 1.1 QUESTIONS AND ANSWERS 
+
+TABLE 1:Questions and answers
 |Sl.no|Questions|Answer|Objective|Function|Constraint|
 |----|---------|------|---------|--------|----------|
-|1|WHAT KIND OF TOY DO YOU NEED?|A TOY WITH LAUNCHING MECHANISM||YES|
-|2|WHAT SHOULD BE THE DIMENSIONS?|IT SHOULD BE RECTANGULAR BOX TYPE|||YES
-|3|WHAT SHOULD BE THE WEIGHT?|LIGHT WEIGHT|YES|||
-|4|SHOULD BE IT PORTABLE OR FIXED?|PORTABLE||YES|
-|5|WHAT IS THE BUDGET?|BETWEEN 1000-1500RS|||YES
-|6|SIZE OF THE MODEL?|30.6 INCHES|||YES
-|7|SIZE OF THE MODEL IN METRES?|0.5-1 METRES|||YES
-|8|DO YOU NEED LIGHTS DURING THE LAUNCHING?|NO||YES|
-|9|DO YOU NEED OUTER COVERING?|YEAH,SURE|YES|||
-|10|DO YOU NEED SEMI-AUTOMATIC OR MONITERING?|SEMI-AUTOMATIC||YES|
-|11|DO YOU PREFER ANY SPECIFIC COLOR?|MULTI-COLOURED|||YES
-|12|WHAT KIND OF MATERIAL WOULD YOU LIKE TO HAVE?|METALLIC BASED|YES|||
+|1|What kind of toy do you need?|A toy with launching mechanism||Yes|
+|2|What should be the shape of the device?|It should be rectangular in shape|||Yes
+|3|What should be the weight?|Light weight|Yes|||
+|4|Should it be portable or fixed?|Portable||Yes|
+|5|What is the budget?|Between 3000-4000RS|||Yes
+|6|Size of the model?|0.5-1m|||Yes
+|7|Do you need lights during launching?|No||Yes|
+|8|Do you need outer covering?|Yes|Yes|||
+|9|Do you need semi-automatic or monitering?|Semi-automatic||Yes|
+|10|Which colour do you prefer?|Red, Black and Yellow|||Yes
+|11|What kind of material would you like to have?|Metallic|Yes|||
 
-#1.2 Basic Survey and Requirements
+## 1.2 BASIC SURVEY AND REQUIREMENTS
+
+TABLE 2:Observations from a literature survey
 
 |Sl.no|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
-|1|WEIGHT OF DEVICE|IT SHOULD BE EASY TO CARRY AND TRANSPORTABLE|
-|2|NO OF OPERATIONS|THE DEVICE SHOULD WORK FOR AT LEAST FOR 5-6 ATTEMPTS|
-|3|COST|DEVICE SHOULD BE BUILT WITH MINIMUM BUDGET|
-|4|NO OF BALLS TO BE LAUNCHED|THE DEVICE SHOULD LAUNCH TWO BALLS PER MINUTE|
-|5|MATERIALS TO BE USED|DEVICE SHOULD BE MADE UP OF NON-TOXIC MATERIALS AND LIGHT WEIGHT|
+|1|Weight of the device|It should be easy to carry and transportable|
+|2|No of operation|The device should work aleast for 5-6 attempts|
+|3|Cost|Device should be built with minimum budget|
+|4|No|THE DEVICE SHOULD LAUNCH TWO BALLS PER MINUTE|
+|5|Materials to be used|Device should be made up of non-toxic and light weight|
 
-#1.3 IDENTIFYING CLIENT'S OBJECTIVES
+## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
+
+TABLE 3:Objectives identified
 
 |Sl.no|Objectives|
 |-----|----------|
-|1|DEVICE SHOULD BE SEMI-AUTOMATIC|
-|2|DEVICE SHOULD BE PORTABLE|
-|3|DEVICE SHOULD BE USER-FRIENDLY|
+|1|Device should be semi-automatic|
+|2|Device should be portable|
+|3|Device should be user friendly|
 
-# Problem Definition Version 1.1:-
+ PROBLEM DEFINITION VERSION 1.1:-
 
 Design a semi-automatic pin ball launching device able to do accurate launch, it should be portable and user-friendly.
 
-#1.4 Identify  Constraints
+## 1.4 IDENTIFY CONSTRAINTS
+
+TABLE 4:Identified constraints
 
 |Sl.no|Constraints|
 |-----|-----------|
-|1|IT SHOULD BE RECTANGULAR BOX TYPE|
-|2|BETWEEN 1000-1500RS|
-|3|30.6 INCHES|
-|4|0.5-1 METRES|
-|5|MULTI-COLOURED|
+|1|It should be rectangular in shape|
+|2|Between 3000-4000RS|
+|4|Size of the model should be 0.5-1m|
+|5|Red, Black and Yellow in colour|
 
-# Problem definition version 1.2
+ PROBLEM DEFINITION VERSION 1.2
 
-Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 30.6 inches,should be able to launch atleast 2 balls per minute,budget to build should not exceed 1500 and it should work 1 hour.
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed 4000 RS and it should work 1 hour.
 
-#1.5 Establish Functions
+## 1.5 ESTABLISH FUNCTIONS
+
+TABLE 5:Identified functions 
 
 |Sl.no|Functions| 
 |-----|---------|
-|1|A TOY WITH LAUNCHING MECHANISM|
-|2|PORTABLE|
-|3|WE DO NOT NEED LIGHT DURING LAUNCH|
-|4|SEMI-AUTOMATIC|
+|1|Portable|
+|2|We do not need lights during launching|
+|3|Semi-automatic|
 
-# Problem Definition Version 1.3:-
+PROBLEM DEFINITION VERSION 1.3:-
 
 
-Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 30.6 inches,should be able to launch atleast 2 balls per minute,budget to build should not exceed 1500 and it should work 1 hour.The device will display level score.
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed 4000RS and it should work 1 hour.The device will display level score.
 
-#2.1 Establishing Functions
+# 2.CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
+
+ TABLE 1:List of all identified functions
+
+## 2.1 ESTABLISHING FUNCTIONS
 
 |Sl.no|Functions|
 |-----|---------|
-|1|HOLD THE TOY|
-|2|CHECK THE BALL AVAILABILITY|
-|3|RELEASING THE BALL FROM THE MOUTH OF THE DEVICE|
-|4|MOVE BALL TO THE WITHDRAWAL SECTION|
-|5|INDICATE PROCESS COMPLETION|
+|1|Hold the toy|
+|2|Check the availablity of the balls|
+|3|Releasing the ball from the mouth of the device|
+|4|Move the ball to the withdrawal section|
+|5|Indicate process completion|
 
-#2.2 Function Tree
+## 2.2 FUNCTION TREE
 
 <img src="https://user-images.githubusercontent.com/105427982/171614308-b1deaf73-2d51-46a9-8e62-61623acc52c3.png">
 
-#2.3 Function Clustering
+## 2.3 FUNCTION CLUSTERING
 
 <img src="https://user-images.githubusercontent.com/105860004/172037010-429e56d5-7694-4c07-9dd0-bfee4b960c4e.jpeg">
 
 
-#2.4 Sub System Identified
+## 2.4 SUB SYSTEM IDENTIFIED
 
 |SL.NO|UNITS|
 |-----|-----|
-|1|HANDLING UNIT|
-|2|SIGNALING UNIT|
-|3|LAUNCHING UNIT|
+|1|Handling unit|
+|2|Signaling unit|
+|3|Launching unit|
 
-#2.5 Establishing Means-Morphological Chart
+## 2.5 ESTABLISHING MEANS-MORPHOLOGICAL CHART
 
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|
 |-----|--------|------|------|------|
