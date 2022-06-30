@@ -117,21 +117,21 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 |4|MODEL TYPE|PLASTIC|WOOD|STEEL|
 |5|STORAGE|CYLINDRICAL|RECTANGULAR|SPIRAL|
 
-#2.6 Concept Generation
+2.6 Concept Generation
 
-#2.6.1 Concept 1
+2.6.1 Concept 1
 
 <img src="https://user-images.githubusercontent.com/105427982/172192036-206fdaa9-697a-43d0-9be8-e01415319f59.jpeg" width =300 height=400>
 
-#2.6.2 Concept 2
+2.6.2 Concept 2
 
 <img src="https://user-images.githubusercontent.com/105427982/172187155-3e7f34ff-cd21-4cd7-a8f6-936778bb704e.jpeg" width=300 height=400>
 
-#2.6.3 Concept 3
+2.6.3 Concept 3
 
 <img src="https://user-images.githubusercontent.com/105427982/172187364-9b0194b0-5b63-43db-8e44-22a94abf9d56.jpeg" width=300 height=400>
 
-#2.6.4 Concept 4
+2.6.4 Concept 4
 
 <img src="https://user-images.githubusercontent.com/105427982/172192721-af5b6b74-2780-4b04-a8cd-79da7e13cb25.jpeg" width=300 height=400>
 
