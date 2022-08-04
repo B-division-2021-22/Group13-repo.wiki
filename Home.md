@@ -59,7 +59,7 @@ TABLE 4:Identified constraints
 
  PROBLEM DEFINITION VERSION 1.2
 
-Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed Rs4000  and it should work 1 hour.
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed Rs 4000  and it should work 1 hour.
 
 ## 1.5 ESTABLISH FUNCTIONS
 
@@ -74,7 +74,7 @@ TABLE 5:Identified functions
 PROBLEM DEFINITION VERSION 1.3:-
 
 
-Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed 4000RS and it should work 1 hour.The device will display level score.
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed Rs 4000 and it should work 1 hour.The device will display level score.
 
 # 2.CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
 
