@@ -112,7 +112,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|
 |-----|--------|------|------|------|
 |1|Hold the ball|Square|circle|plane surface|
-|2|Launch the ball|Remote controll|By battery|Manually|
+|2|Launch the ball|Remote control|By battery|Manually|
 |3|Model type|Plastic|Acrylic and foam sheets|Steel|
 
 2.6 Concept Generation
