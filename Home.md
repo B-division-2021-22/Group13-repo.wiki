@@ -17,8 +17,8 @@ TABLE 1:Questions and answers
 |7|Do you need lights during launching?|No||Yes|
 |8|Do you need outer covering?|Yes|Yes|||
 |9|Do you need semi-automatic or monitering?|Semi-automatic||Yes|
-|10|Which colour do you prefer?|Red, Black and Yellow|||Yes
-|11|What kind of material would you like to have?|Metallic|Yes|||
+|10|Which colour do you prefer?|Red, Black, Orange, White and Yellow |||Yes
+|11|What kind of material would you like to have?|Acrylic and foam sheets|Yes|||
 
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
 
