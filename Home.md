@@ -29,7 +29,7 @@ TABLE 2:Observations from a literature survey
 |1|Weight of the device|It should be easy to carry and transportable|
 |2|No of operation|The device should work aleast for 5-6 attempts|
 |3|Cost|Device should be built with minimum budget|
-|4|No|The device should launch two balls per minute|
+|4|No of ball launch per min|The device should launch two balls per minute|
 |5|Materials to be used|Device should be made up of non-toxic and light weight|
 
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
