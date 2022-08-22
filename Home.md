@@ -88,7 +88,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 |2|Check the availablity of the balls|
 |3|Releasing the ball from the mouth of the device|
 |4|Move the ball to the withdrawal section|
-|5|Indicate process completion|
+
 
 ## 2.2 FUNCTION TREE
 
