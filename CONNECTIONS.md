@@ -1,4 +1,4 @@
-#  5. CIRCUIT DIAGRAMS
+#   CIRCUIT DIAGRAMS
 
   circuit design for entire model
 
