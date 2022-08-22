@@ -55,7 +55,7 @@ TABLE 4:Identified constraints
 |1|It should be rectangular in shape|
 |2|Between 3000-4000RS|
 |4|Size of the model should be 0.5-1m|
-|5|Red, Black and Yellow in colour|
+|5|Red, Black, Orange, White and Yellow in colour|
 
  PROBLEM DEFINITION VERSION 1.2
 
@@ -74,7 +74,7 @@ TABLE 5:Identified functions
 PROBLEM DEFINITION VERSION 1.3:-
 
 
-Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed Rs 4000 and it should work 1 hour.The device will display level score.
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 1m,budget to build should not exceed Rs 4000 and it should work 1 hour.
 
 # 2.CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
 
@@ -114,7 +114,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 |1|Hold the toy|Square|CIRCLE|RECTANGLE|
 |2|INDICATE THE LAUNCH|PRODUCE SOUND|PRODUCE SMOKE|PRODUCE LIGHT|
 |3|LAUNCH THE TOY|REMOTE CONTROL|BY BATTERY|MANUALLY|
-|4|MODEL TYPE|PLASTIC|WOOD|STEEL|
+|4|MODEL TYPE|PLASTIC|ACRYLIC AND FOAM SHEETS|STEEL|
 |5|STORAGE|CYLINDRICAL|RECTANGULAR|SPIRAL|
 
 2.6 Concept Generation
