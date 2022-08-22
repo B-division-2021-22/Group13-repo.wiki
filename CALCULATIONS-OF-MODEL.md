@@ -1,4 +1,3 @@
-Density of Acrylic sheet=1.18g/cm^3
 
 mass of plastic ball=15.8g
 
@@ -32,7 +31,7 @@ T=F X d
 
 REQUIRED MOTOR RPM=300rpm
 
-I=100mAx2x1.55
+I=700mAx2x1.55
  =2.17A
 POWER=2A and 5V ADAPTER
 
