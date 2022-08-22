@@ -151,11 +151,6 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 <img src="https://user-images.githubusercontent.com/105427982/172192721-af5b6b74-2780-4b04-a8cd-79da7e13cb25.jpeg" width=300 height=400>
 
-#  4. CIRCUIT DIAGRAMS
-
-  circuit design for entire model
-
-<img src="https://user-images.githubusercontent.com/105860004/185918859-fbedcb8e-579f-410f-8772-3ba5d519c186.png" height="700" width="600">
 
 
 
