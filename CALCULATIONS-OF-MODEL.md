@@ -17,17 +17,17 @@ Total mass = Mb+Ms
            =0.0455kg
 
 F = Mmg
-  = 15.8x0.0455x1.55x9.8
+ F = 15.8x0.0455x1.55x9.8
 
-  =0.3455N
+ F =0.3455N
 
 T=F X d
 
- =0.3455x11
+ T=0.3455x11
  
- =3.80 Ncm
+ T=3.80 Ncm
 
- =0.38kg cm
+ T=0.38kg cm
  
 
 REQUIRED MOTOR RPM=300rpm
