@@ -1,22 +1,20 @@
 Density of Acrylic sheet=1.18g/cm^3
 
-mass of ball Mb=47250*1.18
+mass of plastic ball=15.8g
 
-               =55755g
+               
+Volume of sticks
+Vs=(11x3x0.9) x 2
+ = 29.7g
 
-Vs=(15 x 15 x 15) x 2
+Mass of sticks
+Ms=29.7x0.048 g/cm^3
+  =1.42g
 
-  =2250g/cm^3
-
-Ms=22.50 x 1.18
-
-  =2655g
-
-Total mass = 2655 + 2.711
-
-           =2657.74g
-
-           =2.65kg
+Total mass = Mb+Ms
+           =15.8+1.42
+           =17.2g
+           =0.01722kg
 
 F = 0.5 x 2.655 x 1.55
 
