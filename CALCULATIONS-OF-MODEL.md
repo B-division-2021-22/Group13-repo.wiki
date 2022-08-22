@@ -28,7 +28,7 @@ T=F X d
  =3.80 Ncm
 
  =0.38kg cm
- 300rpm.
+ 
 
 REQUIRED MOTOR RPM=300rpm
 
