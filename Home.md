@@ -96,7 +96,7 @@ Design a semi-automatic pin ball launching device,which is able to do accurate l
 
 ## 2.3 FUNCTION CLUSTERING
 
-<img src="https://user-images.githubusercontent.com/105860004/172037010-429e56d5-7694-4c07-9dd0-bfee4b960c4e.jpeg">
+<img src="https://user-images.githubusercontent.com/105427982/186056514-fc7f65c7-5c54-4698-87be-f98ca5f18a39.png">
 
 
 ## 2.4 SUB SYSTEM IDENTIFIED
