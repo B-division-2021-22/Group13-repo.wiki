@@ -67,9 +67,8 @@ TABLE 5:Identified functions
 
 |Sl.no|Functions| 
 |-----|---------|
-|1|Portable|
-|2|We do not need lights during launching|
-|3|Semi-automatic|
+|1|Launch the ball|
+|2|Sense the object|
 
 PROBLEM DEFINITION VERSION 1.3:-
 
